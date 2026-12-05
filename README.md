@@ -1,4 +1,4 @@
-# Python Notes – Final Exam Prep: Sets & Tuples
+# Python Notes: Final Exam Prep: Sets & Tuples
 
 Part of my Python learning journal. This entry covers my preparation for the end-of-term Python final.
 
@@ -14,4 +14,4 @@ Step by step, the topics started to click and I noticed I could write code on my
 
 ## Files
 
-- `github2.py` – practice code from this session
+- `github2.py`: practice code from this session
